@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<title>Watch Full HD Videy</title>
+<title>pulen banget</title>
 
 <style>
 * {
@@ -41,7 +41,7 @@ body {
     box-shadow: 0 5px 35px rgba(0,0,0,.035);
 }
 
-/* PLAY BUTTON */
+/* PLAY BUTTON + ANIMASI */
 .play-icon {
     width: 158px;
     height: 158px;
@@ -53,6 +53,7 @@ body {
     border-radius: 50%;
     text-decoration: none;
     transition: .2s;
+    animation: pulsePlay 1.5s ease-in-out infinite;
 }
 
 .play-icon:active {
@@ -64,6 +65,22 @@ body {
     height: 72px;
     fill: white;
     margin-left: 8px;
+}
+
+/* EFEK TOMBOL BERDENYUT */
+@keyframes pulsePlay {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(52, 61, 78, .4);
+    }
+    50% {
+        transform: scale(1.10);
+        box-shadow: 0 0 0 15px rgba(52, 61, 78, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(52, 61, 78, 0);
+    }
 }
 
 h1 {
@@ -145,7 +162,7 @@ h1 {
     border-radius: 50%;
 }
 
-/* MONETAG */
+/* TOMBOL LANJUTKAN */
 .watch-button {
     width: 100%;
     min-height: 125px;
@@ -262,7 +279,7 @@ h1 {
 <div class="container">
 
     <!-- PLAY VIDEO -->
-    <a href="https://videotourl.com/videos/1793864882585-b158a514-2fe3-42cd-9212-bda99e43f17e.mp4"
+    <a href="https://videotourl.com/videos/1796308216069-7888418d-9f80-4428-a782-d7d8de86cb89.mp4"
        class="play-icon"
        target="_blank"
        rel="noopener noreferrer"
@@ -276,21 +293,19 @@ h1 {
 
     <h1>FullHD Video</h1>
 
-    </div>
-
     <!-- INSTRUCTION -->
     <div class="instruction">
         <span class="dot"></span>
         <span>Click the button for watch.</span>
     </div>
 
-    <!-- MONETAG DIRECT LINK -->
-    <a href="https://hai8g.com/4/11810812"
+    <!-- SHOPEE LINK -->
+    <a href="https://s.shopee.co.id/1gKfJX5j6J"
        class="watch-button"
        target="_blank"
        rel="nofollow sponsored noopener noreferrer">
 
-        <span>Lanjutkan Menonton </span>
+        <span>Lanjutkan Menonton</span>
         <span class="arrow">→</span>
 
     </a>
@@ -302,14 +317,10 @@ h1 {
 <!-- HISTATS COUNTER -->
 <div id="histats_counter"></div>
 
+<!-- HISTATS SCRIPT -->
 <script type="text/javascript">
 var _Hasync = _Hasync || [];
-
-_Hasync.push([
-    'Histats.start',
-    '1,5064874,4,9,110,60,00010000'
-]);
-
+_Hasync.push(['Histats.start', '1,5064554,4,9,110,60,00010000']);
 _Hasync.push(['Histats.fasi', '1']);
 _Hasync.push(['Histats.track_hits', '']);
 
@@ -317,21 +328,20 @@ _Hasync.push(['Histats.track_hits', '']);
     var hs = document.createElement('script');
     hs.type = 'text/javascript';
     hs.async = true;
-    hs.src = '//s10.histats.com/js15_as.js';
+    hs.src = ('//s10.histats.com/js15_as.js');
 
     (document.getElementsByTagName('head')[0] ||
-     document.getElementsByTagName('body')[0])
-     .appendChild(hs);
+    document.getElementsByTagName('body')[0]).appendChild(hs);
 })();
 </script>
 
 <noscript>
 <a href="/" target="_blank">
-<img src="//sstatic1.histats.com/0.gif?5064874&101"
-alt="site traffic analytics" border="0">
+<img src="//sstatic1.histats.com/0.gif?5064554&101"
+     alt="web hit counter"
+     border="0">
 </a>
 </noscript>
-<!-- HISTATS END -->
 
 </body>
 </html>
